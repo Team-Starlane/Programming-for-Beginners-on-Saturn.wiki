@@ -41,7 +41,7 @@ Chars are 8bit ints, usually used to store a single character, hence the name. Y
 them without any problems. I think chars are defined as 8 bit ints by most compilers and everyone knows
 what a char is.
 
-Summary:
+## Summary:
 
 Used:
 
