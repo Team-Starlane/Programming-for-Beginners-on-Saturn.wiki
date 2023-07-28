@@ -26,4 +26,31 @@ Hence:
 
 ## Floating point.
 
-Also there are no floating point numbers on the Saturn.  
+Also there are no floating point numbers on the Saturn. So do not use the types "float" and "double".
+Instead use FIXED numbers. These are made up of two integers slapped together, one integer for the
+whole numbers one for the fractional part. This is a bit of coding voodoo, we'll get into later.
+Not using floats makes the Saturn faster, hence the decision by Sega to omit them.
+
+## Booleans.
+
+Booleans are natively supported by jo. Just use the bool type as you please and set it to TRUE or FALSE.
+
+## Chars.
+
+Chars are 8bit ints, usually used to store a single character, hence the name. You should be able to use
+them without any problems. I think chars are defined as 8 bit ints by most compilers and everyone knows
+what a char is.
+
+Summary:
+
+Used:
+
+- int
+- bool
+- char
+- FIXED as replacement for float
+
+Unused / Not Recommended:
+
+short, long, long long, float, double.
+
