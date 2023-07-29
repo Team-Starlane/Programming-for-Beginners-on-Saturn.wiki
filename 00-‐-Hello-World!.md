@@ -19,6 +19,8 @@ Since we are using Jo-Engine, this is what we include via the specified header f
 #include <jo/jo.h>
 ```
 
+## Draw function / Displaying something on screen.
+
 Secondly we define the drawing code aka the code that displays images / text etc. pp. on screen (draws them).
 
 There is no actual game logic as of yet, so this is all that will be called from the main function / program entry point.
