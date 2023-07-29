@@ -1,5 +1,3 @@
-# Hello world!
-
 Let's start with the most basic tutorial, printing Hello world!
 
 The code is stored inside the main.c file:<br>
