@@ -54,3 +54,11 @@ void	jo_main(void)
 	jo_core_run();
 }
 ```
+
+## Things to try for yourself.
+ 
+Here's a long list of colors you can replace JO_COLOR_Black with. Have fun:
+
+https://jo-engine.org/doxygen/colors_8h.html
+
+See what happens, if you compile with JO_COLOR_White. Remember to type the color exactly, how it is written and stay inside the brackets. C is case sensitive. Also don't add any spaces or any other nonsense.
