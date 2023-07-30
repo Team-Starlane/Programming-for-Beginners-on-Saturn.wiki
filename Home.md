@@ -1,6 +1,4 @@
 Welcome to the Programming-for-Beginners-on-Saturn wiki!
 
-All the tutorials:
-
-[00 ‐ Hello World!](https://github.com/Team-Starlane/Programming-for-Beginners-on-Saturn/wiki/00-%E2%80%90-Hello-World!)
+Click on a tutorial and start coding. Tutorials are written in order, so best start at the beginning.
 
